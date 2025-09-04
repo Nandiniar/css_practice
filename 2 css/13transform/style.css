@@ -1,0 +1,7 @@
+.transform{
+    background-color: aqua;
+    transform : translate(10px,200px);  /* 10px is for   x-axis  200px is for y-axis,*/
+    transform:rotate(45deg); /* Isse rotate hoga 45 degree pe*/
+    transform:scale(2,3);  /* yeh 2 horizontal scaling karega and 3 vertical scaling ITne badhege  */
+    transform:skew(20deg) ;/* yeh 20 deg se tilt ho jayega */
+}

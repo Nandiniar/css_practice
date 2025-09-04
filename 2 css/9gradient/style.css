@@ -1,0 +1,55 @@
+.box{
+    border:1px solid black;
+    height:200px;
+    width:150px;
+    background-image:linear-gradient(Red,Blue);
+    background-image:linear-gradient(to right,#ff0000 ,Blue);/* means ke left to right jayegaa*/
+    background-image:linear-gradient(to bottom right,Red, Blue,Green); /* means ke upar left se bottom right means ke diagonal */
+    background-image:linear-gradient(45deg,Red,Blue); /* means angle se bhi ja sakte hai */
+    background-image:linear-gradient(to bottom,rgba(255,0,0,0),rgba(255,0,0,1),rgba(0,255,0,1)) /* here rgba means red, green ,blue and a stands for transparancy jiske value 0 and 1 ke bich hote hai */
+    /* 0 se transparent value aate hai and 1 se he value aate hai */
+    /* default posiition of linear-gradient is from top to bottom */
+
+}
+.mydiv{
+    border : 1px solid black;
+    margin:10px;
+    height:200px;
+    background-image:radial-gradient(red,blue);
+    width: 250px;
+    background-image:radial-gradient(red,blue,orange);
+    background-image:radial-gradient(yellow 8%,orange 10%, blue 19%);
+
+}
+
+.mydiv2{
+    border: 1px solid black;
+    width:200px;
+    height:200px;
+    background-image:conic-gradient(red 20%,yellow,blue,orange);
+}
+.orange{
+    margin-top:10px;
+    width:300px;
+    height:100px;
+    background-image:linear-gradient(to right,rgb(215, 187, 135),orange)
+
+}
+.white{
+    margin-top:0px !important;
+    width:300px;
+    height:100px;
+    background-image:linear-gradient(to right,rgb(222, 216, 216),white);
+}
+.green{
+    margin-top:0px !important;
+    width:300px;
+    height:100px;
+    background-image:linear-gradient(to right,rgb(43, 133, 43),green)
+}
+.tricolor-flag{
+    margin-top:20px;
+    width:300px;
+    height:500px;
+    background-image:linear-gradient(orange,white,green);
+}

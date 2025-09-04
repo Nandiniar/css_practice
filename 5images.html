@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Images</title>
+</head>
+<body>
+  <img src="https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg" width="100px" 
+  height="100px"
+  alt="no image">
+<img src="./dogimage.avif" width="100px" height="100px" alt="no image">
+<picture>
+    <source srcset="./dogimage.avif"/>
+    <source srcset="./dogimage.avif">
+    <img src="./dogimage.avif" alt="">
+
+</picture>
+<!-- The <picture> tag in HTML is used when you want to show an
+     image in different formats or sizes depending on the browser or device
+    <source> tells the browser:
+    "Here is an image option you can use."
+    
+    You can provide multiple
+    <source> tags with different formats (like .avif, .webp, .jpg) or different sizes.
+    
+    The browser will pick the first format it supports.
+    
+    Example: If a browser doesn’t understand .avif, it will skip it and try the next
+    <source>.-->
+
+</body>
+</html>

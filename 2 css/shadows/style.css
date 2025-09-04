@@ -1,0 +1,17 @@
+h1{
+    text-shadow:3px 3px orange; /* HERE 1^st 3 px is horizontal  2^nd 3 px is vertical blur*/
+    text-shadow: 3px 3px 3px orange; /* here 1st 3 px is for horizontal, 2 px is for vertical , 3 px is for blur */
+    text-shadow:3px 3px 3px orange , 5px 5px 5px blue; /* this is use if we want more than 2 colors */
+}
+.box-shadow{
+    background-color: aqua;
+    width:200px;
+    height:200px;
+    color:orange;   
+    box-shadow:10px 10px; /* box-shadow me jo text ka color hota hai wo he box ka color hota hai */
+    box-shadow:10px 10px green; /* aise karne se jo box ke shadow ka color hai wo text ke color ke equal nhi balki jo humne likha hai uske equal ho jayega  
+    Here 1 10px is for horizontal and 2 10px is for vertical */
+    box-shadow:15px 15px 10px pink;/* here first 15 px is for horizontal , 2 15px is for vertical and third value i.e 10px os for blur */
+    box-shadow:10px 10px 8px pink, 10px 10px 8px brown; /* this is use for multiple shadow color*/
+    box-shadow:-10px -10px 8px pink; /* negative value dene se direction change ho jate hai */
+}

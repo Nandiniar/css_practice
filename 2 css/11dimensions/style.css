@@ -1,0 +1,40 @@
+.box{
+    max-height:50px;
+    border : 1px solid black;
+    overflow:scroll;/* isse humara jo content hai wo cut nhi hoga
+    ab yeh box ke andar he rahega and content box ke andar scroll ho payega */
+}
+.mydiv{
+    margin:10px;
+    min-height:100px; /* min-height ke case me minimum height 100px hoge
+    and agar content badh gaya toh box ke height bhi badh jayege  */
+    border :1px solid black;
+    /* overflow  values - hidden, scroll,visible,auto*/
+}
+.visible{
+    margin:10px;
+    max-height:5px;
+    overflow:visible;
+    border :1px solid black;
+
+}
+.scroll{
+ margin:10px;
+ min-height:30px;
+ overflow:scroll;
+ border:1px solid black;
+}
+.auto{
+margin:10px;
+min-height:30px; /* auto wale case me agar kam content ho toh wo visibe ke tareh behave karega
+   and agar hidden wale length ka data ho means ke data ke length jayada badh jaye toh hidden ke tareh use hoga */
+   overflow:auto;
+   border:1px solid black;
+}
+.hidden{
+margin:10px;
+min-height:10px;
+overflow:hidden;
+border:1px solid black;
+
+}
